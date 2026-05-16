@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ultimate Tap Cricket</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="hud">
+  <div>🏏 Score: <span id="score">0</span></div>
+  <div>🎯 Balls: <span id="balls">12</span></div>
+  <div>👑 High Score: <span id="highScore">0</span></div>
+</div>
+
+<div class="theme-buttons">
+  <button onclick="setTheme('csk')">CSK</button>
+  <button onclick="setTheme('rcb')">RCB</button>
+  <button onclick="setTheme('mi')">MI</button>
+</div>
+
+<canvas id="gameCanvas"></canvas>
+
+<div class="controls">
+  <button id="hitBtn">HIT SHOT</button>
+</div>
+
+<div id="message"></div>
+
+<div id="gameOverPopup" class="popup hidden">
+  <h1>GAME OVER</h1>
+  <p>Your Score: <span id="finalScore">0</span></p>
+
+  <button onclick="restartGame()">PLAY AGAIN</button>
+
+  <button onclick="shareScore()">SHARE SCORE</button>
+</div>
+
+<script src="game.js"></script>
+
+</body>
+</html>
